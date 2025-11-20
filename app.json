@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Tecky App",
-    "slug": "tecky-app",
-    "version": "1.0.0",
+    "name": "KREDIFY",
+    "slug": "kredify",
+    "version": "54.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "teckyapp",
+    "scheme": "KREDIFY",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -16,7 +16,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.KREDIFY"
     },
     "web": {
       "bundler": "metro",
@@ -37,6 +38,13 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "98a97b15-55a0-4b26-a847-2c892cc74498"
+
+      }
     }
   }
 }
