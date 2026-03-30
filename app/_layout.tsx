@@ -21,16 +21,19 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack >
         <Stack.Screen name='index' options={{headerShown: false}} />
-        <Stack.Screen name='how-it-works' options={{headerShown: false}} />
-        <Stack.Screen name='information' options={{headerShown: false}} />
-        <Stack.Screen name='information2' options={{headerShown: false}} />
-        <Stack.Screen name='information3' options={{headerShown: false}} />
-        <Stack.Screen name='information4' options={{headerShown: false}} />
-        <Stack.Screen name='information5' options={{headerShown: false}} />
-        <Stack.Screen name='information6' options={{headerShown: false}} />
-        <Stack.Screen name='information7' options={{headerShown: false}} />
-        <Stack.Screen name='information8' options={{headerShown: false}} />
-        <Stack.Screen name='information9' options={{headerShown: false}} />
+        <Stack.Screen name='splash1' options={{headerShown: false}} />
+        <Stack.Screen name='splash2' options={{headerShown: false}} />
+        <Stack.Screen name='splash3' options={{headerShown: false}} />
+        <Stack.Screen name='Login' options={{headerShown: false}} />
+        <Stack.Screen name='accountDetails' options={{headerShown: false}} />
+        <Stack.Screen name='veifyPhoneNumber' options={{headerShown: false}} />
+        <Stack.Screen name='idDocuments' options={{headerShown: false}} />
+        <Stack.Screen name='proofOfAddress' options={{headerShown: false}} />
+        <Stack.Screen name='success' options={{headerShown: false}} />
+        <Stack.Screen name='createPassword' options={{headerShown: false}} />
+        <Stack.Screen name='success2' options={{headerShown: false}} />
+        <Stack.Screen name='dashboard' options={{headerShown: false}} />
+        <Stack.Screen name='sideMenuBar' options={{headerShown: false}} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="+not-found" />
       </Stack>
